@@ -1,0 +1,136 @@
+{
+  "schema": "nocturnal_bot_dispatch.v1",
+  "generated_at": "2026-12-11T08:45:25Z",
+  "base_url": "",
+  "cases": [
+    {
+      "case_id": "tfda-2026-ethylene-oxide-border-rejections",
+      "canonical_url": "/cases/tfda-2026-ethylene-oxide-border-rejections.html",
+      "next_check_date": "2027-01-15",
+      "conclusions_asserted": false,
+      "then": {
+        "label": "Jan 13, 2026 (first 2026 border rejection)",
+        "text": "TFDA border inspection feed (InfoId=52) logged 5 empty-capsule shipments from one importer testing 0.5 to 18.9 mg/kg ethylene oxide in Jan 2026, plus US Caesar dressing (0.7 mg/kg) and US oregano (57.6 mg/kg) through Jun 16, 2026.",
+        "struck_through": true
+      },
+      "now": {
+        "label": "Dec 11, 2026 (as-of check)",
+        "text": "TFDA DataAction official news feed (through Dec 8, 2026) records zero 2026 public news notices referencing ethylene oxide following the Jan 13, 2026 border rejection.",
+        "struck_through": false
+      },
+      "taint_alert_count": 0,
+      "pen_holder_names": [
+        "TFDA"
+      ],
+      "dissent_names": [],
+      "posts": [
+        {
+          "index": 1,
+          "role": "hook",
+          "text": "7 imported food and empty-capsule lots tested positive for ethylene oxide (up to 57.6 mg/kg) at Taiwan's border in 2026.\n\nThen (Jan 13, 2026 (first 2026 border rejection)): TFDA border inspection feed (InfoId=52) logged 5 empty-capsule shipments from one importer testing 0.5 to 18.9 mg/kg ethylene oxide in Jan 2026, plus US Caesar dressing (0.7 mg/kg) and US oregano (57.6 mg/kg) through Jun 16, 2026.\nNow (Dec 11, 2026 (as-of check)): TFDA DataAction official news feed (through Dec 8, 2026) records zero 2026 public news notices referencing ethylene oxide following the Jan 13, 2026 border rejection."
+        },
+        {
+          "index": 2,
+          "role": "named_pen_holders",
+          "text": "On the record (TFDA): TFDA (2026-12-11: Day 332 since 2026-01-13: 0 official TFDA news notices matched keyword '環氧乙烷' in captured feed (sha256:157766d2ca21).)"
+        },
+        {
+          "index": 3,
+          "role": "loophole_and_pattern",
+          "text": "Repeated single-importer empty-capsule rejections (5 lots in Jan 2026) remain documented in InfoId=52 without a linked DataAction news advisory."
+        },
+        {
+          "index": 4,
+          "role": "vault_and_clock",
+          "text": "Full receipt trail & pen-holder scorecards in the Vault for matter tfda-2026-ethylene-oxide-border-rejections. Next scheduled check: 2027-01-15."
+        }
+      ]
+    },
+    {
+      "case_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+      "canonical_url": "/cases/tfda-2026-indonesia-cassava-sweetener-repeat.html",
+      "next_check_date": "2027-01-15",
+      "conclusions_asserted": false,
+      "then": {
+        "label": "Jan 13, 2026 (first 5 rejections)",
+        "text": "TFDA border inspection feed (InfoId=52) logged 14 separate 2026 rejections (Jan 13 to Sep 22, 2026) for importer 22487569 covering Indonesia-origin cassava crackers, banana snacks, and peppercorns, including 13 sweetener detections (saccharin/cyclamate) and 1 fipronil detection.",
+        "struck_through": true
+      },
+      "now": {
+        "label": "Dec 11, 2026 (as-of check)",
+        "text": "Each of the 14 non-compliant shipments was ordered returned or destroyed at the border; TFDA DataAction news feed (through Dec 8, 2026) contains zero notices mentioning the importer or repeat rejection series.",
+        "struck_through": false
+      },
+      "taint_alert_count": 0,
+      "pen_holder_names": [
+        "TFDA"
+      ],
+      "dissent_names": [],
+      "posts": [
+        {
+          "index": 1,
+          "role": "hook",
+          "text": "One importer accounted for 14 separate Taiwan border rejections across 9 months in 2026 for Indonesia-origin snack shipments.\n\nThen (Jan 13, 2026 (first 5 rejections)): TFDA border inspection feed (InfoId=52) logged 14 separate 2026 rejections (Jan 13 to Sep 22, 2026) for importer 22487569 covering Indonesia-origin cassava crackers, banana snacks, and peppercorns, including 13 sweetener detections (saccharin/cyclamate) and 1 fipronil detection.\nNow (Dec 11, 2026 (as-of check)): Each of the 14 non-compliant shipments was ordered returned or destroyed at the border; TFDA DataAction news feed (through Dec 8, 2026) contains zero notices mentioning the importer or repeat rejection series."
+        },
+        {
+          "index": 2,
+          "role": "named_pen_holders",
+          "text": "On the record (TFDA): TFDA (2026-12-11: Day 332 since 2026-01-13: 0 official TFDA news notices matched keyword '西霸企業' in captured feed (sha256:157766d2ca21).)"
+        },
+        {
+          "index": 3,
+          "role": "loophole_and_pattern",
+          "text": "Per-shipment return/destruction orders are logged individually in InfoId=52 without an aggregated repeat-importer summary in the DataAction news feed."
+        },
+        {
+          "index": 4,
+          "role": "vault_and_clock",
+          "text": "Full receipt trail & pen-holder scorecards in the Vault for matter tfda-2026-indonesia-cassava-sweetener-repeat. Next scheduled check: 2027-01-15."
+        }
+      ]
+    },
+    {
+      "case_id": "tfda-2026-sudan-dye-border-rejections",
+      "canonical_url": "/cases/tfda-2026-sudan-dye-border-rejections.html",
+      "next_check_date": "2027-01-15",
+      "conclusions_asserted": false,
+      "then": {
+        "label": "Jan 20, 2026 (first 2026 border rejection)",
+        "text": "TFDA border inspection feed (InfoId=52) logged the first 2026 Sudan III chili rejection, followed by 7 additional Sudan I, III, and IV rejections across spices and sauces through Sep 15, 2026; all 8 shipments were ordered destroyed.",
+        "struck_through": true
+      },
+      "now": {
+        "label": "Dec 11, 2026 (as-of check)",
+        "text": "TFDA DataAction official news feed (660 records through Dec 8, 2026) contains zero food-notice entries referencing Sudan dye border rejections after the Jan 20, 2026 finding.",
+        "struck_through": false
+      },
+      "taint_alert_count": 0,
+      "pen_holder_names": [
+        "TFDA"
+      ],
+      "dissent_names": [],
+      "posts": [
+        {
+          "index": 1,
+          "role": "hook",
+          "text": "8 Sudan I/III/IV food shipments were rejected and ordered destroyed at Taiwan's border between Jan 20 and Sep 15, 2026 across 4 origin jurisdictions.\n\nThen (Jan 20, 2026 (first 2026 border rejection)): TFDA border inspection feed (InfoId=52) logged the first 2026 Sudan III chili rejection, followed by 7 additional Sudan I, III, and IV rejections across spices and sauces through Sep 15, 2026; all 8 shipments were ordered destroyed.\nNow (Dec 11, 2026 (as-of check)): TFDA DataAction official news feed (660 records through Dec 8, 2026) contains zero food-notice entries referencing Sudan dye border rejections after the Jan 20, 2026 finding."
+        },
+        {
+          "index": 2,
+          "role": "named_pen_holders",
+          "text": "On the record (TFDA): TFDA (2026-12-11: Day 325 since 2026-01-20: 0 official TFDA news notices matched keyword '蘇丹色素' in captured feed (sha256:157766d2ca21).)"
+        },
+        {
+          "index": 3,
+          "role": "loophole_and_pattern",
+          "text": "Border rejection rows appear in InfoId=52 open data without linked follow-up notices in the public TFDA DataAction news feed."
+        },
+        {
+          "index": 4,
+          "role": "vault_and_clock",
+          "text": "Full receipt trail & pen-holder scorecards in the Vault for matter tfda-2026-sudan-dye-border-rejections. Next scheduled check: 2027-01-15."
+        }
+      ]
+    }
+  ]
+}

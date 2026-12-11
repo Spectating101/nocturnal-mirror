@@ -1,0 +1,255 @@
+{
+  "schema": "nocturnal_publication_dossier.v1",
+  "case_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+  "canonical_url": "/cases/tfda-2026-indonesia-cassava-sweetener-repeat.html",
+  "headline": "Taiwan TFDA 2026 Border Rejections: 14 Repeat Rejections for One Importer of Indonesia-Origin Snacks",
+  "editorial_status": "public_safe_cut",
+  "conclusions_asserted": false,
+  "at_a_glance": {
+    "then": {
+      "label": "Jan 13, 2026 (first 5 rejections)",
+      "text": "TFDA border inspection feed (InfoId=52) logged 14 separate 2026 rejections (Jan 13 to Sep 22, 2026) for importer 22487569 covering Indonesia-origin cassava crackers, banana snacks, and peppercorns, including 13 sweetener detections (saccharin/cyclamate) and 1 fipronil detection.",
+      "struck_through": true
+    },
+    "now": {
+      "label": "Dec 11, 2026 (as-of check)",
+      "text": "Each of the 14 non-compliant shipments was ordered returned or destroyed at the border; TFDA DataAction news feed (through Dec 8, 2026) contains zero notices mentioning the importer or repeat rejection series.",
+      "struck_through": false
+    }
+  },
+  "next_check_date": "2027-01-15",
+  "taint_alerts": [],
+  "pen_holders": {
+    "majority_and_decision_makers": [
+      {
+        "pen_holder_id": "tfda",
+        "name": "TFDA",
+        "role_class": "regulator",
+        "office": "Taiwan Food and Drug Administration",
+        "portrait": {
+          "url": null,
+          "source_url": "https://www.fda.gov.tw/DataAction",
+          "captured_at": null,
+          "policy": "official_public_record_only"
+        },
+        "signed_actions": [
+          {
+            "action_id": "17ca2f919f62",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-01-13",
+            "action_summary": "木薯餅 | 檢出甜味劑糖精0.24 g/kg、環己基（代）磺醯胺酸0.02 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-442455b587d7",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          },
+          {
+            "action_id": "9f7f4392aaeb",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-01-13",
+            "action_summary": "木薯餅 | 檢出甜味劑糖精0.12 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-7974b9addd73",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          },
+          {
+            "action_id": "b619b6f46388",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-01-13",
+            "action_summary": "木薯餅 | 檢出甜味劑糖精0.14 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-e304db1a1d5a",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          },
+          {
+            "action_id": "caee66c5e17e",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-01-13",
+            "action_summary": "木薯餅 | 檢出甜味劑糖精0.10 g/kg、環己基（代）磺醯胺酸0.15 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-aaaa4a065a71",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          },
+          {
+            "action_id": "fd51579a643e",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-01-13",
+            "action_summary": "香蕉點心 | 檢出甜味劑糖精、環己基 (代) 磺醯胺酸 | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-b891174a3271",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          },
+          {
+            "action_id": "5244513ca32c",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-02-03",
+            "action_summary": "胡椒粒 | 檢出殘留農藥芬普尼0.004 ppm | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-3daa62368bb2",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          },
+          {
+            "action_id": "0e3dfda4b39d",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-02-24",
+            "action_summary": "木薯餅 | 檢出甜味劑糖精0.02 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-cca9d7cc12ef",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          },
+          {
+            "action_id": "a5acb92f1db4",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-04-14",
+            "action_summary": "香蕉點心 | 檢出甜味劑糖精0.11 g/kg及環己基(代)磺醯胺酸1.19 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-e50292acf125",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          },
+          {
+            "action_id": "b9796b8e5f14",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-06-16",
+            "action_summary": "木薯餅 | 檢出甜味劑糖精0.09 g/kg及環己基（代）磺醯胺酸0.97 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-d809b2b03cfc",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          },
+          {
+            "action_id": "26b76cca67d8",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-08-18",
+            "action_summary": "木薯餅 | 檢出環己基(代)磺醯胺酸0.11 g/kg及糖精0.03 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-d644edfad7d2",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          },
+          {
+            "action_id": "23a8c098addf",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-09-08",
+            "action_summary": "麵餅 | 檢出環己基(代)磺醯胺酸0.04 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-ce60d634ec58",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          },
+          {
+            "action_id": "1b97bea36afd",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-09-22",
+            "action_summary": "木薯餅 | 檢出糖精0.02 g/kg及環己基(代)磺醯胺酸0.38 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-4113a46c37c4",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          },
+          {
+            "action_id": "690883a6f152",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-09-22",
+            "action_summary": "千禧餅 | 檢出糖精0.06 g/kg、環己基(代)磺醯胺酸0.06 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-67c7ee3faefc",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          },
+          {
+            "action_id": "74a3d8c6da92",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-09-22",
+            "action_summary": "木薯餅 | 檢出糖精0.02 g/kg、環己基(代)磺醯胺酸0.04 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-fa1843826ff2",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          },
+          {
+            "action_id": "4fd19a17c938",
+            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+            "observed_at": "2026-12-11",
+            "action_summary": "Day 332 since 2026-01-13: 0 official TFDA news notices matched keyword '西霸企業' in captured feed (sha256:157766d2ca21).",
+            "outcome_tag": "regulatory_silence_clock",
+            "source_url": "https://www.fda.gov.tw/DataAction",
+            "docket_or_ref": "TFDA-CLOCK-2026-12-11-157766d2",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          }
+        ],
+        "taint_alert_count": 0
+      }
+    ],
+    "recorded_minority_dissents": []
+  },
+  "distinct_source_urls": [
+    "https://www.fda.gov.tw/DataAction",
+    "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx"
+  ],
+  "four_post_thread": [
+    {
+      "index": 1,
+      "role": "hook",
+      "text": "One importer accounted for 14 separate Taiwan border rejections across 9 months in 2026 for Indonesia-origin snack shipments.\n\nThen (Jan 13, 2026 (first 5 rejections)): TFDA border inspection feed (InfoId=52) logged 14 separate 2026 rejections (Jan 13 to Sep 22, 2026) for importer 22487569 covering Indonesia-origin cassava crackers, banana snacks, and peppercorns, including 13 sweetener detections (saccharin/cyclamate) and 1 fipronil detection.\nNow (Dec 11, 2026 (as-of check)): Each of the 14 non-compliant shipments was ordered returned or destroyed at the border; TFDA DataAction news feed (through Dec 8, 2026) contains zero notices mentioning the importer or repeat rejection series."
+    },
+    {
+      "index": 2,
+      "role": "named_pen_holders",
+      "text": "On the record (TFDA): TFDA (2026-12-11: Day 332 since 2026-01-13: 0 official TFDA news notices matched keyword '西霸企業' in captured feed (sha256:157766d2ca21).)"
+    },
+    {
+      "index": 3,
+      "role": "loophole_and_pattern",
+      "text": "Per-shipment return/destruction orders are logged individually in InfoId=52 without an aggregated repeat-importer summary in the DataAction news feed."
+    },
+    {
+      "index": 4,
+      "role": "vault_and_clock",
+      "text": "Full receipt trail & pen-holder scorecards in the Vault for matter tfda-2026-indonesia-cassava-sweetener-repeat. Next scheduled check: 2027-01-15."
+    }
+  ],
+  "four_act_arc": [
+    {
+      "act": 1,
+      "name": "Cold Open",
+      "body": "Fourteen 2026 TFDA border rejection rows trace to one importer of Indonesia-origin snacks. Review the verified open-data trail."
+    },
+    {
+      "act": 2,
+      "name": "Receipt Drop (Before vs. Now)",
+      "body": "Compare Jan 13, 2026 (first 5 rejections) (TFDA border inspection feed (InfoId=52) logged 14 separate 2026 rejections (Jan 13 to Sep 22, 2026) for importer 22487569 covering Indonesia-origin cassava crackers, banana snacks, and peppercorns, including 13 sweetener detections (saccharin/cyclamate) and 1 fipronil detection.) against Dec 11, 2026 (as-of check) (Each of the 14 non-compliant shipments was ordered returned or destroyed at the border; TFDA DataAction news feed (through Dec 8, 2026) contains zero notices mentioning the importer or repeat rejection series.) using bound source passages."
+    },
+    {
+      "act": 3,
+      "name": "Pen-Holder Roll Call",
+      "body": "Examine named decision-makers and their signed actions: TFDA (2026-12-11: Day 332 since 2026-01-13: 0 official TFDA news notices matched keyword '西霸企業' in captured feed (sha256:157766d2ca21).)."
+    },
+    {
+      "act": 4,
+      "name": "Open Clock & Blast Radius",
+      "body": "Per-shipment return/destruction orders are logged individually in InfoId=52 without an aggregated repeat-importer summary in the DataAction news feed. Re-check scheduled for 2027-01-15."
+    }
+  ]
+}

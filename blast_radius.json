@@ -1,0 +1,22 @@
+{
+  "schema": "nocturnal_blast_radius.v1",
+  "pen_holder_count": 1,
+  "multi_matter_pen_holders": [
+    {
+      "pen_holder_id": "tfda",
+      "name": "TFDA",
+      "role_class": "regulator",
+      "office": "Taiwan Food and Drug Administration",
+      "matter_count": 3,
+      "matters": [
+        "tfda-2026-ethylene-oxide-border-rejections",
+        "tfda-2026-indonesia-cassava-sweetener-repeat",
+        "tfda-2026-sudan-dye-border-rejections"
+      ],
+      "action_count": 32
+    }
+  ],
+  "retroactive_taint_propagations": [],
+  "conclusions_asserted": false,
+  "read_only": true
+}

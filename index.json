@@ -1,0 +1,39 @@
+{
+  "schema": "nocturnal_release_index.v1",
+  "generated_at": "2026-12-11T08:45:25Z",
+  "base_url": "",
+  "case_count": 3,
+  "pen_holder_count": 1,
+  "cases": [
+    {
+      "case_id": "tfda-2026-ethylene-oxide-border-rejections",
+      "headline": "Taiwan TFDA 2026 Border Rejections: 7 Ethylene Oxide Shipments Logged (Jan-Jun 2026)",
+      "canonical_url": "/cases/tfda-2026-ethylene-oxide-border-rejections.html",
+      "next_check_date": "2027-01-15",
+      "majority_count": 1,
+      "dissent_count": 0,
+      "taint_count": 0,
+      "source_url_count": 2
+    },
+    {
+      "case_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
+      "headline": "Taiwan TFDA 2026 Border Rejections: 14 Repeat Rejections for One Importer of Indonesia-Origin Snacks",
+      "canonical_url": "/cases/tfda-2026-indonesia-cassava-sweetener-repeat.html",
+      "next_check_date": "2027-01-15",
+      "majority_count": 1,
+      "dissent_count": 0,
+      "taint_count": 0,
+      "source_url_count": 2
+    },
+    {
+      "case_id": "tfda-2026-sudan-dye-border-rejections",
+      "headline": "Taiwan TFDA 2026 Border Rejections: 8 Sudan Dye Shipments Logged (Jan-Sep 2026)",
+      "canonical_url": "/cases/tfda-2026-sudan-dye-border-rejections.html",
+      "next_check_date": "2027-01-15",
+      "majority_count": 1,
+      "dissent_count": 0,
+      "taint_count": 0,
+      "source_url_count": 2
+    }
+  ]
+}
