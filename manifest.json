@@ -1,0 +1,23 @@
+{
+  "schema": "nocturnal_release_bundle.v1",
+  "generated_at": "2026-12-11T08:45:25Z",
+  "base_url": "",
+  "route_style": "static",
+  "case_count": 3,
+  "pen_holder_count": 1,
+  "file_count": 11,
+  "bundle_root_sha256": "f7d731d999edf3baeda8a71aed99be1ac062ef866398ee360907d67f9b082796",
+  "files": {
+    "blast_radius.json": "8a1ea614a78d3ac9faf52d3bb5a23bc4db5c292fce9cb7e0c961320e8df12a91",
+    "cases/tfda-2026-ethylene-oxide-border-rejections.json": "3926e5298a78142e8ccae2556876220614f511aa919865d8e806f07e736020e7",
+    "cases/tfda-2026-ethylene-oxide-border-rejections.md": "20f63117d9ff201d2257d71334de61ad475841a1b38111d53b038262df0f56fa",
+    "cases/tfda-2026-indonesia-cassava-sweetener-repeat.json": "2182aa1f27d9014f740fa15fe210228cfdf33b8d57b21ec2fb8d8d8be5e2fc42",
+    "cases/tfda-2026-indonesia-cassava-sweetener-repeat.md": "591c46b926517bf96050e55d71c4678bfc018888b7be4245b45e04f3fa6753da",
+    "cases/tfda-2026-sudan-dye-border-rejections.json": "2565274329640f0f8da8c07c5d2292c6112549762d5aef75756452802ce8234a",
+    "cases/tfda-2026-sudan-dye-border-rejections.md": "4839ab8cb24a65af60b12c4bddc69d620bb9d208d9ddef64debcb0cf59d527ea",
+    "feeds/dispatch_queue.json": "a764241d328f64349fe26c2c31c716ff1dba30c409ac432ad7a3ef9c0b00f5e7",
+    "feeds/rss.xml": "742daab8402b232c5fb47095538587105700bc55f9ec693d971accefea7b4812",
+    "index.json": "9966095aa1f57a851208fea41947ce417fc7761ba5548b2c930d292733fc75a9",
+    "pen_holders/tfda.json": "d9d1bf540a61f3a3074b4a1e6e988c5a26e96a08a8a8fd306981f0a3be2cf315"
+  }
+}

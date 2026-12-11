@@ -1,0 +1,189 @@
+{
+  "schema": "nocturnal_publication_dossier.v1",
+  "case_id": "tfda-2026-sudan-dye-border-rejections",
+  "canonical_url": "/cases/tfda-2026-sudan-dye-border-rejections.html",
+  "headline": "Taiwan TFDA 2026 Border Rejections: 8 Sudan Dye Shipments Logged (Jan-Sep 2026)",
+  "editorial_status": "public_safe_cut",
+  "conclusions_asserted": false,
+  "at_a_glance": {
+    "then": {
+      "label": "Jan 20, 2026 (first 2026 border rejection)",
+      "text": "TFDA border inspection feed (InfoId=52) logged the first 2026 Sudan III chili rejection, followed by 7 additional Sudan I, III, and IV rejections across spices and sauces through Sep 15, 2026; all 8 shipments were ordered destroyed.",
+      "struck_through": true
+    },
+    "now": {
+      "label": "Dec 11, 2026 (as-of check)",
+      "text": "TFDA DataAction official news feed (660 records through Dec 8, 2026) contains zero food-notice entries referencing Sudan dye border rejections after the Jan 20, 2026 finding.",
+      "struck_through": false
+    }
+  },
+  "next_check_date": "2027-01-15",
+  "taint_alerts": [],
+  "pen_holders": {
+    "majority_and_decision_makers": [
+      {
+        "pen_holder_id": "tfda",
+        "name": "TFDA",
+        "role_class": "regulator",
+        "office": "Taiwan Food and Drug Administration",
+        "portrait": {
+          "url": null,
+          "source_url": "https://www.fda.gov.tw/DataAction",
+          "captured_at": null,
+          "policy": "official_public_record_only"
+        },
+        "signed_actions": [
+          {
+            "action_id": "9c7b866b9f1b",
+            "matter_id": "tfda-2026-sudan-dye-border-rejections",
+            "observed_at": "2026-01-20",
+            "action_summary": "辣椒段 | 檢出蘇丹色素三號 | 進口商: 95476808 元盛國際貿易有限公司 | 處置: 案內不符合商品依規定銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-316976ef20bd",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:24Z"
+          },
+          {
+            "action_id": "2bc5953e3aa4",
+            "matter_id": "tfda-2026-sudan-dye-border-rejections",
+            "observed_at": "2026-02-03",
+            "action_summary": "黑胡椒粒 | 檢出蘇丹色素四號 | 進口商: 53077576 鴻慶成食品有限公司 | 處置: 案內不符合商品依規定銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-d42f17920f61",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:24Z"
+          },
+          {
+            "action_id": "6684717be62c",
+            "matter_id": "tfda-2026-sudan-dye-border-rejections",
+            "observed_at": "2026-04-28",
+            "action_summary": "辣椒乾 | 檢出蘇丹色素三號 | 進口商: 91123950 魔術鮮食有限公司 | 處置: 案內不符合商品依規定銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-3fddada66a9f",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:24Z"
+          },
+          {
+            "action_id": "8dcc9ac3d53f",
+            "matter_id": "tfda-2026-sudan-dye-border-rejections",
+            "observed_at": "2026-06-30",
+            "action_summary": "桂花 | 檢出殘留農藥磷化氫0.044 ppm及蘇丹色素三號 | 進口商: 16956851 南穎昌貿易有限公司 | 處置: 案內不符合商品依規定銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-6e8ebda51cfe",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:24Z"
+          },
+          {
+            "action_id": "948ec53d2431",
+            "matter_id": "tfda-2026-sudan-dye-border-rejections",
+            "observed_at": "2026-08-25",
+            "action_summary": "辣椒片 | 檢出蘇丹色素三號 | 進口商: 54138740 環球辣滋食品有限公司 | 處置: 案內不符合商品依規定銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-b323350d8d42",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:24Z"
+          },
+          {
+            "action_id": "a7797c2d25d5",
+            "matter_id": "tfda-2026-sudan-dye-border-rejections",
+            "observed_at": "2026-09-01",
+            "action_summary": "馬拉盞 | 檢出蘇丹色素一號 | 進口商: 60325512 程盈有限公司 | 處置: 案內不符合商品依規定銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-94e490e18d8c",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:24Z"
+          },
+          {
+            "action_id": "e42616149c02",
+            "matter_id": "tfda-2026-sudan-dye-border-rejections",
+            "observed_at": "2026-09-08",
+            "action_summary": "調味醬(蟹肉風味) | 檢出蘇丹色素一號 | 進口商: 24623800 鼎勛國際有限公司 | 處置: 案內不符合商品依規定銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-b79c5eaf5918",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:24Z"
+          },
+          {
+            "action_id": "d9d3e53ab04b",
+            "matter_id": "tfda-2026-sudan-dye-border-rejections",
+            "observed_at": "2026-09-15",
+            "action_summary": "調味粉 | 檢出蘇丹色素四號 | 進口商: 31176756 天崧企業有限公司 | 處置: 案內不符合商品依規定銷毀。",
+            "outcome_tag": "tfda_border_notice",
+            "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
+            "docket_or_ref": "tfda-border-11d87df7af23",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:24Z"
+          },
+          {
+            "action_id": "8aa8c1870406",
+            "matter_id": "tfda-2026-sudan-dye-border-rejections",
+            "observed_at": "2026-12-11",
+            "action_summary": "Day 325 since 2026-01-20: 0 official TFDA news notices matched keyword '蘇丹色素' in captured feed (sha256:157766d2ca21).",
+            "outcome_tag": "regulatory_silence_clock",
+            "source_url": "https://www.fda.gov.tw/DataAction",
+            "docket_or_ref": "TFDA-CLOCK-2026-12-11-157766d2",
+            "is_minority_dissent": false,
+            "recorded_at": "2026-12-11T08:45:25Z"
+          }
+        ],
+        "taint_alert_count": 0
+      }
+    ],
+    "recorded_minority_dissents": []
+  },
+  "distinct_source_urls": [
+    "https://www.fda.gov.tw/DataAction",
+    "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx"
+  ],
+  "four_post_thread": [
+    {
+      "index": 1,
+      "role": "hook",
+      "text": "8 Sudan I/III/IV food shipments were rejected and ordered destroyed at Taiwan's border between Jan 20 and Sep 15, 2026 across 4 origin jurisdictions.\n\nThen (Jan 20, 2026 (first 2026 border rejection)): TFDA border inspection feed (InfoId=52) logged the first 2026 Sudan III chili rejection, followed by 7 additional Sudan I, III, and IV rejections across spices and sauces through Sep 15, 2026; all 8 shipments were ordered destroyed.\nNow (Dec 11, 2026 (as-of check)): TFDA DataAction official news feed (660 records through Dec 8, 2026) contains zero food-notice entries referencing Sudan dye border rejections after the Jan 20, 2026 finding."
+    },
+    {
+      "index": 2,
+      "role": "named_pen_holders",
+      "text": "On the record (TFDA): TFDA (2026-12-11: Day 325 since 2026-01-20: 0 official TFDA news notices matched keyword '蘇丹色素' in captured feed (sha256:157766d2ca21).)"
+    },
+    {
+      "index": 3,
+      "role": "loophole_and_pattern",
+      "text": "Border rejection rows appear in InfoId=52 open data without linked follow-up notices in the public TFDA DataAction news feed."
+    },
+    {
+      "index": 4,
+      "role": "vault_and_clock",
+      "text": "Full receipt trail & pen-holder scorecards in the Vault for matter tfda-2026-sudan-dye-border-rejections. Next scheduled check: 2027-01-15."
+    }
+  ],
+  "four_act_arc": [
+    {
+      "act": 1,
+      "name": "Cold Open",
+      "body": "Eight 2026 TFDA border rejections detected Sudan I, III, or IV in imported spices and sauces. Check the primary SHA-256 receipts."
+    },
+    {
+      "act": 2,
+      "name": "Receipt Drop (Before vs. Now)",
+      "body": "Compare Jan 20, 2026 (first 2026 border rejection) (TFDA border inspection feed (InfoId=52) logged the first 2026 Sudan III chili rejection, followed by 7 additional Sudan I, III, and IV rejections across spices and sauces through Sep 15, 2026; all 8 shipments were ordered destroyed.) against Dec 11, 2026 (as-of check) (TFDA DataAction official news feed (660 records through Dec 8, 2026) contains zero food-notice entries referencing Sudan dye border rejections after the Jan 20, 2026 finding.) using bound source passages."
+    },
+    {
+      "act": 3,
+      "name": "Pen-Holder Roll Call",
+      "body": "Examine named decision-makers and their signed actions: TFDA (2026-12-11: Day 325 since 2026-01-20: 0 official TFDA news notices matched keyword '蘇丹色素' in captured feed (sha256:157766d2ca21).)."
+    },
+    {
+      "act": 4,
+      "name": "Open Clock & Blast Radius",
+      "body": "Border rejection rows appear in InfoId=52 open data without linked follow-up notices in the public TFDA DataAction news feed. Re-check scheduled for 2027-01-15."
+    }
+  ]
+}
