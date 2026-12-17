@@ -277,7 +277,8 @@ h2.section-title {
   color: var(--muted);
   white-space: nowrap;
 }
-.badge-mono { font-family: var(--mono); font-weight: 500; }
+.badge-mono { font-family: var(--mono); font-weight: 500; white-space: normal; overflow-wrap: anywhere; max-width: 100%; }
+.badge:empty { display: none; }
 .badge-ok { background: var(--ok-bg); color: var(--ok); border-color: #b7e4c7; }
 .badge-warn { background: var(--warn-bg); color: var(--warn); border-color: #f6d5a3; }
 .badge-danger { background: var(--danger-bg); color: var(--danger); border-color: var(--danger-line); }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Methodology &amp; Evaluator Guide — Nocturnal</title>
+<title>Methodology &amp; Evaluator Guide · Nocturnal</title>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -23,24 +23,29 @@
   <ol>
     <li><strong>Inspect a delta:</strong> Open any dossier on <a href="index.html">Dossiers</a> and compare its <em>Then</em> vs. <em>Now</em> boxes against the dated official records listed below it.</li>
     <li><strong>Run the live hash check:</strong> Open <a href="verify.html">Verify</a> and click <em>Run In-Browser SHA-256 Audit</em> to hash every canonical JSON, Markdown, and RSS file directly in your browser.</li>
-    <li><strong>Verify completely offline:</strong> Download the mirror and run <code>sha256sum -c SHA256SUMS</code> and <code>openssl ts -verify</code> against <code>bundle_root.tsr</code> — no Nocturnal install, no Python, and no trust in the mirror host required.</li>
+    <li><strong>Verify completely offline:</strong> Download the mirror and run <code>sha256sum -c SHA256SUMS</code> and <code>openssl ts -verify</code> against <code>bundle_root.tsr</code>. No Nocturnal install, no Python, and no trust in the mirror host required.</li>
   </ol>
 </section>
 <section class="card">
   <h2 class="section-title" style="margin-top:0">What Nocturnal Proves vs. Does Not Prove</h2>
   <div class="delta-grid">
-    <div class="delta-box delta-now"><span class="delta-kicker">What Is Cryptographically Bound</span>      <p>Exact file bytes at capture time (SHA-256), pre-existence before an external RFC 3161 TSA timestamp, exact verbatim quote presence in preserved source text, and separation of minority dissents from majority panels.</p></div>
+    <div class="delta-box delta-now"><span class="delta-kicker">What Is Cryptographically Bound</span>      <p>The exact bytes of the canonical records listed in <code>SHA256SUMS</code>, and, when a <code>bundle_root.tsr</code> token is present, that those bytes existed before the time an outside RFC 3161 timestamp authority signed. Quote presence in saved sources is a check run when the record was built, not a cryptographic proof. The HTML pages are listed in <code>SITE_SHA256SUMS</code>, which carries no timestamp.</p></div>
     <div class="delta-box"><span class="delta-kicker">Explicit Non-Claims</span>      <p>Hash integrity and automated checks do <strong>not</strong> establish real-world truth, legal guilt, corrupt intent, or completeness of public feeds. Every conclusion remains subject to human editorial and legal review.</p></div>
   </div>
 </section>
 <section class="card">
   <h2 class="section-title" style="margin-top:0">Machine-Readable Endpoints</h2>
   <ul>
-    <li><a href="index.json"><code>index.json</code></a> — Case index with counts and canonical routes</li>
-    <li><a href="blast_radius.json"><code>blast_radius.json</code></a> — Cross-matter overlap and active retroactive taint propagations</li>
-    <li><a href="feeds/rss.xml"><code>feeds/rss.xml</code></a> — RSS 2.0 subscription feed</li>
-    <li><a href="manifest.json"><code>manifest.json</code></a> &amp; <a href="SHA256SUMS"><code>SHA256SUMS</code></a> — Deterministic integrity manifest</li>
+    <li><a href="index.json"><code>index.json</code></a>: case index with counts and canonical routes</li>
+    <li><a href="blast_radius.json"><code>blast_radius.json</code></a>: cross-matter overlap and active retroactive taint propagations</li>
+    <li><a href="feeds/rss.xml"><code>feeds/rss.xml</code></a>: RSS 2.0 subscription feed</li>
+    <li><a href="manifest.json"><code>manifest.json</code></a> &amp; <a href="SHA256SUMS"><code>SHA256SUMS</code></a>: deterministic integrity manifest</li>
   </ul>
+</section>
+<section class="card" id="corrections">
+  <h2 class="section-title" style="margin-top:0">Corrections and removal requests</h2>
+  <p>If a record here is wrong, out of date, or names you and should not, say so at <a href="https://github.com/Spectating101/nocturnal-mirror/issues" rel="noopener noreferrer">this address</a>. Name the page and what is wrong; a link to the official source that shows it helps. Do not post private personal information in a public request: say that you need a private channel and one will be arranged.</p>
+  <p>Nothing here is edited silently. A correction is published as a new sealed release with its own checksums and timestamp, and the earlier release stays listed with a note of what changed and why. A record withdrawn for a person's safety or privacy is removed from the pages, and the release note says a record was withdrawn without repeating it.</p>
 </section>
 
 </main>
