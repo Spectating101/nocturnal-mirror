@@ -13,4 +13,4 @@ More notices does not mean more risk: the count depends on how much was imported
 
 Source: Taiwan Food and Drug Administration, Ministry of Health and Welfare, [Open Government Data License, version 1.0](https://data.gov.tw/license). Older copies come from the Internet Archive. This project is independent and not affiliated with TFDA.
 
-Found an error? [Open an issue](https://github.com/Spectating101/nocturnal-mirror/issues).
+Found an error? Report it at https://github.com/Spectating101/nocturnal-mirror/issues
