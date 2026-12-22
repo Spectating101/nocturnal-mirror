@@ -26,8 +26,8 @@ openssl ts -reply -in bundle_root.tsr -text
 
 ## Anchor Metadata
 
-- **Bundle Root SHA-256:** `f7d731d999edf3baeda8a71aed99be1ac062ef866398ee360907d67f9b082796`
+- **Bundle Root SHA-256:** `856d2db0197e68b480d1095e2af6c17c28c89f3426f143f67a52f5208c08bfb4`
 - **Stamped Target Mode:** `sha256sums` (`SHA256SUMS`)
 - **TSA Endpoint:** `http://timestamp.digicert.com`
-- **TSA GenTime:** `Dec 11 08:45:25 2026 GMT`
-- **Token SHA-256 (`bundle_root.tsr`):** `c91a59e94c0c30d336a3717acd61b4cd5fb93912261f28bb9d7e2e464188ceb7`
+- **TSA GenTime:** `Dec 21 20:31:45 2026 GMT`
+- **Token SHA-256 (`bundle_root.tsr`):** `7e3c08f38dad58de0f9a2cfbcbf2bc70cc4c776f0b4bdd0db8a5149da181ec27`

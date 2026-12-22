@@ -320,6 +320,16 @@ h2.section-title {
   padding: 0.95rem 1.15rem;
   margin-bottom: 0.85rem;
 }
+.archived-banner {
+  background: var(--warn-bg);
+  border: 1px solid #f6d5a3;
+  border-left: 4px solid var(--warn);
+  border-radius: 8px;
+  padding: 0.85rem 1.1rem;
+  margin: 0.85rem 0 1rem;
+  font-size: 0.92rem;
+  color: var(--ink);
+}
 .dissent {
   background: var(--dissent-bg);
   border: 1px solid var(--line);
