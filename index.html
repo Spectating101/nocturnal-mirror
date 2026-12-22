@@ -2,64 +2,92 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Archive Index · Nocturnal</title>
-<link rel="stylesheet" href="assets/site.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taiwan border food rejections, searchable</title>
+<meta name="description" content="Search Taiwan FDA border inspection failures by product, country, substance and year, in English and Chinese, including years the agency no longer lists.">
+<link rel="canonical" href="https://spectating101.github.io/nocturnal-mirror/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Taiwan border food rejections, searchable">
+<meta property="og:description" content="5,685 Taiwan FDA border inspection failures in English and Chinese, by product, country, substance and year. 2,970 are no longer on the agency&#x27;s own list.">
+<meta property="og:url" content="https://spectating101.github.io/nocturnal-mirror/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Taiwan FDA border inspection failures, merged from saved copies", "alternateName": "臺灣食藥署邊境查驗不合格公告彙整", "description": "5,685 Taiwan FDA border inspection failures in English and Chinese, by product, country, substance and year. 2,970 are no longer on the agency's own list.", "url": "https://spectating101.github.io/nocturnal-mirror/", "inLanguage": ["en", "zh-Hant"], "isAccessibleForFree": true, "license": "https://data.gov.tw/license", "isBasedOn": "https://data.gov.tw/dataset/6133", "dateModified": "2026-12-22", "temporalCoverage": "2007-08-08/2026-12-22", "spatialCoverage": "Taiwan", "creator": {"@type": "Organization", "name": "Nocturnal", "url": "https://spectating101.github.io/nocturnal-mirror/"}, "keywords": ["food safety", "import refusals", "border rejection", "pesticide residue", "Taiwan", "TFDA"], "variableMeasured": ["product", "country of origin", "problem", "substance and amount", "outcome", "whether still listed"], "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://spectating101.github.io/nocturnal-mirror/data/records.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://spectating101.github.io/nocturnal-mirror/data/history.json"}]}</script>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/page.css">
 </head>
 <body>
-<header class="topbar">
-  <div class="topbar-inner">
-    <a class="brand" href="index.html"><span class="brand-name">Nocturnal</span><span class="brand-tag">Verifiable Public Record</span></a>
-    <nav class="nav" aria-label="Archive navigation"><a href="index.html" class="active">Dossiers</a><a href="pen-holders.html">Pen-Holders</a><a href="watches.html">Open Clocks</a><a href="verify.html">Verify</a><a href="about.html">Method</a><span class="nav-sep" aria-hidden="true"></span><a href="feeds/rss.xml" class="nav-meta">RSS</a><a href="index.json" class="nav-meta">JSON</a></nav>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="name" href="./">Nocturnal</a>
+    <nav aria-label="Page">
+      <a href="#records" data-t="nav_records">Records</a>
+      <a href="#removed" data-t="nav_removed">What was removed</a>
+      <a href="#method" data-t="nav_method">Method and limits</a>
+    </nav>
+    <button type="button" id="lang" class="plain" lang="zh-Hant">中文</button>
   </div>
 </header>
-<main class="container">
-<section class="hero">
-  <h1>Verifiable Accountability Archive</h1>
-  <p class="hero-lead">Tamper-evident public dossiers tracking documented regulatory and judicial records across time (Then vs. Now), linked directly to primary sources and independently verifiable offline with standard <code>sha256sum</code> and <code>openssl</code>.</p>
-  <div class="meta-row"><span class="badge badge-ok">RFC 3161 Anchored · Dec 21 20:31:45 2026 GMT</span>  <a class="badge badge-mono" href="verify.html">Root: 856d2db0197e68b4…</a></div>
-  <div class="stats-strip">
-    <div class="stat-box"><span class="stat-label">Published Dossiers</span><span class="stat-value">3</span><span class="stat-sub">public-safe cuts</span></div>
-    <div class="stat-box"><span class="stat-label">Documented Actions</span><span class="stat-value">29</span><span class="stat-sub">1 source URLs</span></div>
-    <div class="stat-box"><span class="stat-label">Active Taint Alerts</span><span class="stat-value">0</span><span class="stat-sub">1 pen-holder profile(s)</span></div>
-    <div class="stat-box"><span class="stat-label">Cryptographic Proof</span><span class="stat-value">RFC 3161</span><span class="stat-sub"><a href="verify.html">Run live audit &rarr;</a></span></div>
-  </div>
-</section>
-<h2 class="section-title">Published Dossiers</h2><div class="toolbar no-print">
-  <input id="dossier-search" class="search-input" type="search" placeholder="Filter dossiers by keyword, matter ID, chemical, or agency…" aria-label="Filter dossiers">
-  <div class="filter-pills">
-    <button type="button" class="pill-btn active" data-filter="all">All</button>
-    <button type="button" class="pill-btn" data-filter="taint">Taint Alerts</button>
-    <span id="visible-count" class="badge" aria-live="polite"></span>
-  </div>
-</div>
-<article class="dossier-card" data-dossier-card="1" data-tags="dossier" data-search="tfda-2026-ethylene-oxide-border-rejections Taiwan FDA Border Rejections: 7 Lots with Ethylene Oxide Stopped at the Border (Jan–Jun 2026) TFDA&#39;s border-rejection open data (InfoId=52) lists 7 lots in which ethylene oxide was detected: 5 lots of empty capsules from one importer (0.5 to 18.9 mg/kg), one of Caesar dressing (0.7 mg/kg) and one of oregano (57.6 mg/kg), the last two from the United States. All 7 were stopped at the border and ordered returned or destroyed. All 7 notices were still listed in TFDA&#39;s open data, unchanged.">
-  <div class="card-header"><h2 class="card-title"><a href="cases/tfda-2026-ethylene-oxide-border-rejections.html">Taiwan FDA Border Rejections: 7 Lots with Ethylene Oxide Stopped at the Border (Jan–Jun 2026)</a></h2></div>
-  <div class="meta-row"><span class="badge badge-mono">tfda-2026-ethylene-oxide-border-rejections</span><span class="badge badge-accent">7 logged actions</span><span class="badge">1 bound sources</span><span class="badge badge-warn">Next check 2027-01-15</span></div>
-    <div class="delta-grid">
-    <div class="delta-box"><span class="delta-kicker">Then · Jan 13 to Jun 16, 2026</span><p>TFDA&#39;s border-rejection open data (InfoId=52) lists 7 lots in which ethylene oxide was detected: 5 lots of empty capsules from one importer (0.5 to 18.9 mg/kg), one of Caesar dressing (0.7 mg/kg) and one of oregano (57.6 mg/kg), the last two from the United States. All 7 were stopped at the border and ordered returned or destroyed.</p></div>
-    <div class="delta-box delta-now"><span class="delta-kicker">Now · Dec 22, 2026</span><p>All 7 notices were still listed in TFDA&#39;s open data, unchanged.</p></div>
-  </div>
-</article><article class="dossier-card" data-dossier-card="1" data-tags="dossier" data-search="tfda-2026-indonesia-cassava-sweetener-repeat Taiwan FDA Border Rejections: 14 Lots from Indonesia for One Importer Stopped at the Border (Jan–Sep 2026) TFDA&#39;s border-rejection open data (InfoId=52) lists 14 rejected lots from Indonesia for one importer (company number 22487569): 13 lots of cassava, banana and other snack or baked products in which saccharin, cyclamate or both were detected, and one lot of peppercorns in which the pesticide fipronil was detected. All 14 were stopped at the border and ordered returned or destroyed. All 14 notices were still listed in TFDA&#39;s open data, unchanged.">
-  <div class="card-header"><h2 class="card-title"><a href="cases/tfda-2026-indonesia-cassava-sweetener-repeat.html">Taiwan FDA Border Rejections: 14 Lots from Indonesia for One Importer Stopped at the Border (Jan–Sep 2026)</a></h2></div>
-  <div class="meta-row"><span class="badge badge-mono">tfda-2026-indonesia-cassava-sweetener-repeat</span><span class="badge badge-accent">14 logged actions</span><span class="badge">1 bound sources</span><span class="badge badge-warn">Next check 2027-01-15</span></div>
-    <div class="delta-grid">
-    <div class="delta-box"><span class="delta-kicker">Then · Jan 13 to Sep 22, 2026</span><p>TFDA&#39;s border-rejection open data (InfoId=52) lists 14 rejected lots from Indonesia for one importer (company number 22487569): 13 lots of cassava, banana and other snack or baked products in which saccharin, cyclamate or both were detected, and one lot of peppercorns in which the pesticide fipronil was detected. All 14 were stopped at the border and ordered returned or destroyed.</p></div>
-    <div class="delta-box delta-now"><span class="delta-kicker">Now · Dec 22, 2026</span><p>All 14 notices were still listed in TFDA&#39;s open data, unchanged.</p></div>
-  </div>
-</article><article class="dossier-card" data-dossier-card="1" data-tags="dossier" data-search="tfda-2026-sudan-dye-border-rejections Taiwan FDA Border Rejections: 8 Lots with Sudan Dyes Stopped at the Border (Jan–Sep 2026) TFDA&#39;s border-rejection open data (InfoId=52) lists 8 lots of spices, sauces and dried osmanthus in which Sudan I, III or IV was detected, from 8 importers: 4 lots from China, 2 from Vietnam, 1 from Hong Kong and 1 from India. All 8 were stopped at the border and ordered destroyed. All 8 notices were still listed in TFDA&#39;s open data, unchanged. TFDA has since listed one more Sudan-dye rejection, dated Dec 15, 2026, which is not included on this page.">
-  <div class="card-header"><h2 class="card-title"><a href="cases/tfda-2026-sudan-dye-border-rejections.html">Taiwan FDA Border Rejections: 8 Lots with Sudan Dyes Stopped at the Border (Jan–Sep 2026)</a></h2></div>
-  <div class="meta-row"><span class="badge badge-mono">tfda-2026-sudan-dye-border-rejections</span><span class="badge badge-accent">8 logged actions</span><span class="badge">1 bound sources</span><span class="badge badge-warn">Next check 2027-01-15</span></div>
-    <div class="delta-grid">
-    <div class="delta-box"><span class="delta-kicker">Then · Jan 20 to Sep 15, 2026</span><p>TFDA&#39;s border-rejection open data (InfoId=52) lists 8 lots of spices, sauces and dried osmanthus in which Sudan I, III or IV was detected, from 8 importers: 4 lots from China, 2 from Vietnam, 1 from Hong Kong and 1 from India. All 8 were stopped at the border and ordered destroyed.</p></div>
-    <div class="delta-box delta-now"><span class="delta-kicker">Now · Dec 22, 2026</span><p>All 8 notices were still listed in TFDA&#39;s open data, unchanged. TFDA has since listed one more Sudan-dye rejection, dated Dec 15, 2026, which is not included on this page.</p></div>
-  </div>
-</article>
+<main class="wrap">
+  <h1 data-t="title">Goods that failed Taiwan's border inspection</h1>
+  <p class="lede" id="lede"></p>
+  <noscript><p class="note">The search needs JavaScript. All records are also in <a href="data/records.csv">one CSV file</a>.</p></noscript>
+
+  <section id="records" aria-labelledby="records-h">
+    <h2 id="records-h" class="sr" data-t="nav_records">Records</h2>
+    <form id="filters" role="search" autocomplete="off">
+      <label class="wide"><span data-t="f_search">Product, substance or country</span>
+        <input type="search" id="q" name="q"></label>
+      <label><span data-t="f_origin">Country</span><select id="origin" name="origin"></select></label>
+      <label><span data-t="f_problem">Problem</span><select id="problem" name="problem"></select></label>
+      <label><span data-t="f_group">Type of goods</span><select id="group" name="group"></select></label>
+      <label><span data-t="f_status">On TFDA's list</span><select id="status" name="status"></select></label>
+    </form>
+    <p id="tries"></p>
+
+    <figure class="years">
+      <figcaption><span id="years-title"></span>
+        <span class="key"><i class="k-listed"></i><span data-t="k_listed">still on TFDA's list</span></span>
+        <span class="key"><i class="k-gone"></i><span data-t="k_gone">no longer listed</span></span>
+        <span class="key"><i class="k-gap"></i><span data-t="k_gap">no copy found</span></span>
+      </figcaption>
+      <div id="years" role="group" aria-labelledby="years-title"></div>
+    </figure>
+
+    <div class="result-row">
+      <p id="count" role="status" aria-live="polite"></p>
+      <div class="actions">
+        <button type="button" id="clear" class="plain" data-t="clear" hidden>Clear filters</button>
+        <button type="button" id="csv" class="button" data-t="csv">Download these rows (CSV)</button>
+      </div>
+    </div>
+    <table id="table">
+      <thead><tr>
+        <th scope="col" data-t="h_date">Date</th>
+        <th scope="col" data-t="h_product">Product</th>
+        <th scope="col" data-t="h_origin">Country</th>
+        <th scope="col" data-t="h_found">What was found</th>
+        <th scope="col" data-t="h_status">On TFDA's list</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div id="empty" class="empty" hidden>
+      <p data-t="empty">No notices match these filters.</p>
+      <button type="button" class="button" id="empty-clear" data-t="clear">Clear filters</button>
+    </div>
+    <button type="button" id="more" class="button more" hidden></button>
+  </section>
+
+  <section id="removed" class="prose" aria-labelledby="removed-h">
+    <h2 id="removed-h" data-t="removed_h">What was removed</h2>
+    <div id="removed-body"></div>
+  </section>
+
+  <section id="method" class="prose" aria-labelledby="method-h">
+    <h2 id="method-h" data-t="method_h">Method and limits</h2>
+    <div id="method-body"></div>
+  </section>
 </main>
-<footer class="site-footer">
-  <p>Records reflect documented docket, legislative, or regulatory filings only. Minority dissents remain separate from majority holdings; unverified claims are not asserted as verdicts.</p>
-  <p>Static zero-server mirror · <a href="verify.html">SHA-256 Manifest &amp; RFC 3161 Proof</a> · <a href="about.html">Methodology &amp; Non-Claims</a></p>
-</footer>
-<script src="assets/app.js" defer></script>
+<footer><div class="wrap"><p id="foot"></p></div></footer>
+<script src="assets/records.js"></script>
+<script src="assets/page.js"></script>
 </body>
 </html>
