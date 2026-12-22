@@ -3,43 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Methodology &amp; Evaluator Guide · Nocturnal</title>
+<title>Method and corrections · Nocturnal</title>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="index.html"><span class="brand-name">Nocturnal</span><span class="brand-tag">Verifiable Public Record</span></a>
-    <nav class="nav" aria-label="Archive navigation"><a href="cases.html">Dossiers</a><a href="pen-holders.html">Pen-Holders</a><a href="watches.html">Open Clocks</a><a href="verify.html">Verify</a><a href="about.html" class="active">Method</a><span class="nav-sep" aria-hidden="true"></span><a href="feeds/rss.xml" class="nav-meta">RSS</a><a href="index.json" class="nav-meta">JSON</a></nav>
+    <a class="brand" href="index.html"><span class="brand-name">Nocturnal</span><span class="brand-tag">Public records, kept</span></a>
+    <nav class="nav" aria-label="Archive navigation"><a href="index.html">Search all notices</a><a href="cases.html">Case pages</a><a href="pen-holders.html">Agencies</a><a href="watches.html">Next checks</a><a href="verify.html">Verify</a><a href="about.html" class="active">Method</a><span class="nav-sep" aria-hidden="true"></span><a href="feeds/rss.xml" class="nav-meta">RSS</a><a href="index.json" class="nav-meta">JSON</a></nav>
   </div>
 </header>
 <main class="container">
 <div class="hero">
-  <h1>Methodology, Scope &amp; 3-Minute Evaluator Guide</h1>
-  <p class="hero-lead">Nocturnal is a custody-hashed public record and accountability workbench. It preserves primary government, regulatory, and court records before silent edits or rolling cutoffs, and checks claims strictly against saved local copies.</p>
+  <h1>Method and corrections</h1>
+  <p class="hero-lead">Nocturnal saves official records before they are changed or taken down, and checks what it says against the saved copies.</p>
 </div>
 <section class="card">
-  <h2 class="section-title" style="margin-top:0">How to Audit This Mirror in 3 Minutes</h2>
+  <h2 class="section-title" style="margin-top:0">How to check these pages</h2>
   <ol>
-    <li><strong>Inspect a delta:</strong> Open any dossier on <a href="cases.html">Dossiers</a> and compare its <em>Then</em> vs. <em>Now</em> boxes against the dated official records listed below it.</li>
-    <li><strong>Run the live hash check:</strong> Open <a href="verify.html">Verify</a> and click <em>Run In-Browser SHA-256 Audit</em> to hash every canonical JSON, Markdown, and RSS file directly in your browser.</li>
-    <li><strong>Verify completely offline:</strong> Download the mirror and run <code>sha256sum -c SHA256SUMS</code> and <code>openssl ts -verify</code> against <code>bundle_root.tsr</code>. No Nocturnal install, no Python, and no trust in the mirror host required.</li>
+    <li><strong>Compare the summary with the records:</strong> open any <a href="cases.html">case page</a> and read its <em>Then</em> and <em>Now</em> boxes against the official records listed below them.</li>
+    <li><strong>Check the files in your browser:</strong> open <a href="verify.html">Verify</a> and press the check button.</li>
+    <li><strong>Check them offline:</strong> download the site and run <code>sha256sum -c SHA256SUMS</code> and <code>openssl ts -verify</code> against <code>bundle_root.tsr</code>. Nothing of ours needs to be installed.</li>
   </ol>
 </section>
 <section class="card">
-  <h2 class="section-title" style="margin-top:0">What Nocturnal Proves vs. Does Not Prove</h2>
+  <h2 class="section-title" style="margin-top:0">What the checks show, and what they do not</h2>
   <div class="delta-grid">
-    <div class="delta-box delta-now"><span class="delta-kicker">What Is Cryptographically Bound</span>      <p>The exact bytes of the canonical records listed in <code>SHA256SUMS</code>, and, when a <code>bundle_root.tsr</code> token is present, that those bytes existed before the time an outside RFC 3161 timestamp authority signed. Quote presence in saved sources is a check run when the record was built, not a cryptographic proof. The HTML pages are listed in <code>SITE_SHA256SUMS</code>, which carries no timestamp.</p></div>
-    <div class="delta-box"><span class="delta-kicker">Explicit Non-Claims</span>      <p>Hash integrity and automated checks do <strong>not</strong> establish real-world truth, legal guilt, corrupt intent, or completeness of public feeds. Every conclusion remains subject to human editorial and legal review.</p></div>
+    <div class="delta-box delta-now"><span class="delta-kicker">What they show</span>      <p>The exact bytes of the canonical records listed in <code>SHA256SUMS</code>, and, when a <code>bundle_root.tsr</code> token is present, that those bytes existed before the time an outside RFC 3161 timestamp authority signed. Quote presence in saved sources is a check run when the record was built, not a cryptographic proof. The HTML pages are listed in <code>SITE_SHA256SUMS</code>, which carries no timestamp.</p></div>
+    <div class="delta-box"><span class="delta-kicker">What they do not show</span>      <p>Hash integrity and automated checks do <strong>not</strong> establish real-world truth, legal guilt, corrupt intent, or completeness of public feeds. Every conclusion remains subject to human editorial and legal review.</p></div>
   </div>
 </section>
 <section class="card">
-  <h2 class="section-title" style="margin-top:0">Machine-Readable Endpoints</h2>
+  <h2 class="section-title" style="margin-top:0">Data files</h2>
   <ul>
-    <li><a href="index.json"><code>index.json</code></a>: case index with counts and canonical routes</li>
-    <li><a href="blast_radius.json"><code>blast_radius.json</code></a>: cross-matter overlap and active retroactive taint propagations</li>
-    <li><a href="feeds/rss.xml"><code>feeds/rss.xml</code></a>: RSS 2.0 subscription feed</li>
-    <li><a href="manifest.json"><code>manifest.json</code></a> &amp; <a href="SHA256SUMS"><code>SHA256SUMS</code></a>: deterministic integrity manifest</li>
+    <li><a href="index.json"><code>index.json</code></a>: list of case pages</li>
+    <li><a href="blast_radius.json"><code>blast_radius.json</code></a>: agencies that appear in more than one case</li>
+    <li><a href="feeds/rss.xml"><code>feeds/rss.xml</code></a>: feed</li>
+    <li><a href="manifest.json"><code>manifest.json</code></a> &amp; <a href="SHA256SUMS"><code>SHA256SUMS</code></a>: checksums</li>
   </ul>
 </section>
 <section class="card" id="sources">
@@ -55,8 +55,8 @@
 
 </main>
 <footer class="site-footer">
-  <p>Records reflect documented docket, legislative, or regulatory filings only. Minority dissents remain separate from majority holdings; unverified claims are not asserted as verdicts.</p>
-  <p>Static zero-server mirror · <a href="verify.html">SHA-256 Manifest &amp; RFC 3161 Proof</a> · <a href="about.html">Methodology &amp; Non-Claims</a></p>
+  <p>These pages quote official records as published. A record here is not a finding of guilt or intent.</p>
+  <p><a href="verify.html">Check the files</a> · <a href="about.html">Method and corrections</a></p>
 </footer>
 <script src="assets/app.js" defer></script>
 </body>
