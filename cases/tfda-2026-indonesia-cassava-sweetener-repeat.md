@@ -1,11 +1,16 @@
-# Taiwan TFDA 2026 Border Rejections: 14 Repeat Rejections for One Importer of Indonesia-Origin Snacks
+# Taiwan FDA Border Rejections: 14 Lots from Indonesia for One Importer Stopped at the Border (Jan–Sep 2026)
 
-**Matter:** `tfda-2026-indonesia-cassava-sweetener-repeat` · **Generated:** `2026-12-11T08:45:25Z` · **Conclusions Asserted:** `False`
+**Matter:** `tfda-2026-indonesia-cassava-sweetener-repeat` · **Generated:** `2026-12-21T20:31:45Z` · **Conclusions Asserted:** `False`
 
 ## Before / Now
 
-- **THEN (Jan 13, 2026 (first 5 rejections)):** ~~TFDA border inspection feed (InfoId=52) logged 14 separate 2026 rejections (Jan 13 to Sep 22, 2026) for importer 22487569 covering Indonesia-origin cassava crackers, banana snacks, and peppercorns, including 13 sweetener detections (saccharin/cyclamate) and 1 fipronil detection.~~
-- **NOW (Dec 11, 2026 (as-of check)):** **Each of the 14 non-compliant shipments was ordered returned or destroyed at the border; TFDA DataAction news feed (through Dec 8, 2026) contains zero notices mentioning the importer or repeat rejection series.**
+- **THEN (Jan 13 to Sep 22, 2026):** TFDA's border-rejection open data (InfoId=52) lists 14 rejected lots from Indonesia for one importer (company number 22487569): 13 lots of cassava, banana and other snack or baked products in which saccharin, cyclamate or both were detected, and one lot of peppercorns in which the pesticide fipronil was detected. All 14 were stopped at the border and ordered returned or destroyed.
+- **NOW (Dec 22, 2026):** **All 14 notices were still listed in TFDA's open data, unchanged.**
+
+## Revision
+
+- `2026-12-22`: Removed the statement that TFDA's news feed contained no matching notices. Only that one feed had been checked, so it could not show whether TFDA had said anything elsewhere. The TFDA records quoted here are unchanged. The summary now also covers the lots that were neither cassava nor banana products.
+- Earlier release: https://github.com/Spectating101/nocturnal-mirror/tree/ef77666
 
 ## Pen-Holders & Decision-Makers (Majority / Active Record)
 
@@ -25,7 +30,6 @@
   - `2026-09-22` (tfda_border_notice) [tfda-border-4113a46c37c4]: 木薯餅 | 檢出糖精0.02 g/kg及環己基(代)磺醯胺酸0.38 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。
   - `2026-09-22` (tfda_border_notice) [tfda-border-67c7ee3faefc]: 千禧餅 | 檢出糖精0.06 g/kg、環己基(代)磺醯胺酸0.06 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。
   - `2026-09-22` (tfda_border_notice) [tfda-border-fa1843826ff2]: 木薯餅 | 檢出糖精0.02 g/kg、環己基(代)磺醯胺酸0.04 g/kg | 進口商: 22487569 西霸企業有限公司 | 處置: 案內不符合商品依規定退運或銷毀。
-  - `2026-12-11` (regulatory_silence_clock) [TFDA-CLOCK-2026-12-11-157766d2]: Day 332 since 2026-01-13: 0 official TFDA news notices matched keyword '西霸企業' in captured feed (sha256:157766d2ca21).
 
 ## Recorded Minority Dissents (Separate From Majority Ruling)
 
@@ -35,18 +39,18 @@ _None recorded._
 
 **Post 1 (hook):**
 
-One importer accounted for 14 separate Taiwan border rejections across 9 months in 2026 for Indonesia-origin snack shipments.
+Taiwan's border inspection stopped 14 lots from Indonesia for one importer between January and September 2026.
 
-Then (Jan 13, 2026 (first 5 rejections)): TFDA border inspection feed (InfoId=52) logged 14 separate 2026 rejections (Jan 13 to Sep 22, 2026) for importer 22487569 covering Indonesia-origin cassava crackers, banana snacks, and peppercorns, including 13 sweetener detections (saccharin/cyclamate) and 1 fipronil detection.
-Now (Dec 11, 2026 (as-of check)): Each of the 14 non-compliant shipments was ordered returned or destroyed at the border; TFDA DataAction news feed (through Dec 8, 2026) contains zero notices mentioning the importer or repeat rejection series.
+Then (Jan 13 to Sep 22, 2026): TFDA's border-rejection open data (InfoId=52) lists 14 rejected lots from Indonesia for one importer (company number 22487569): 13 lots of cassava, banana and other snack or baked products in which saccharin, cyclamate or both were detected, and one lot of peppercorns in which the pesticide fipronil was detected. All 14 were stopped at the border and ordered returned or destroyed.
+Now (Dec 22, 2026): All 14 notices were still listed in TFDA's open data, unchanged.
 
 **Post 2 (named_pen_holders):**
 
-On the record (TFDA): TFDA (2026-12-11: Day 332 since 2026-01-13: 0 official TFDA news notices matched keyword '西霸企業' in captured feed (sha256:157766d2ca21).)
+On the record (TFDA): 14 border-rejection notices dated Jan 13 to Sep 22, 2026
 
 **Post 3 (loophole_and_pattern):**
 
-Per-shipment return/destruction orders are logged individually in InfoId=52 without an aggregated repeat-importer summary in the DataAction news feed.
+TFDA lists each rejected lot as its own row. This page groups 14 of those rows by importer.
 
 **Post 4 (vault_and_clock):**
 
@@ -56,16 +60,16 @@ Full receipt trail & pen-holder scorecards in the Vault for matter tfda-2026-ind
 
 ### Act 1: Cold Open
 
-Fourteen 2026 TFDA border rejection rows trace to one importer of Indonesia-origin snacks. Review the verified open-data trail.
+Fourteen TFDA border-rejection notices from 2026 list the same importer and the same country of origin.
 
 ### Act 2: Receipt Drop (Before vs. Now)
 
-Compare Jan 13, 2026 (first 5 rejections) (TFDA border inspection feed (InfoId=52) logged 14 separate 2026 rejections (Jan 13 to Sep 22, 2026) for importer 22487569 covering Indonesia-origin cassava crackers, banana snacks, and peppercorns, including 13 sweetener detections (saccharin/cyclamate) and 1 fipronil detection.) against Dec 11, 2026 (as-of check) (Each of the 14 non-compliant shipments was ordered returned or destroyed at the border; TFDA DataAction news feed (through Dec 8, 2026) contains zero notices mentioning the importer or repeat rejection series.) using bound source passages.
+Compare Jan 13 to Sep 22, 2026 (TFDA's border-rejection open data (InfoId=52) lists 14 rejected lots from Indonesia for one importer (company number 22487569): 13 lots of cassava, banana and other snack or baked products in which saccharin, cyclamate or both were detected, and one lot of peppercorns in which the pesticide fipronil was detected. All 14 were stopped at the border and ordered returned or destroyed.) against Dec 22, 2026 (All 14 notices were still listed in TFDA's open data, unchanged.) using bound source passages.
 
 ### Act 3: Pen-Holder Roll Call
 
-Examine named decision-makers and their signed actions: TFDA (2026-12-11: Day 332 since 2026-01-13: 0 official TFDA news notices matched keyword '西霸企業' in captured feed (sha256:157766d2ca21).).
+Examine named decision-makers and their signed actions: 14 border-rejection notices dated Jan 13 to Sep 22, 2026.
 
 ### Act 4: Open Clock & Blast Radius
 
-Per-shipment return/destruction orders are logged individually in InfoId=52 without an aggregated repeat-importer summary in the DataAction news feed. Re-check scheduled for 2027-01-15.
+TFDA lists each rejected lot as its own row. This page groups 14 of those rows by importer. Re-check scheduled for 2027-01-15.

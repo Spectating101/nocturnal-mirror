@@ -1,11 +1,16 @@
-# Taiwan TFDA 2026 Border Rejections: 8 Sudan Dye Shipments Logged (Jan-Sep 2026)
+# Taiwan FDA Border Rejections: 8 Lots with Sudan Dyes Stopped at the Border (Jan–Sep 2026)
 
-**Matter:** `tfda-2026-sudan-dye-border-rejections` · **Generated:** `2026-12-11T08:45:25Z` · **Conclusions Asserted:** `False`
+**Matter:** `tfda-2026-sudan-dye-border-rejections` · **Generated:** `2026-12-21T20:31:45Z` · **Conclusions Asserted:** `False`
 
 ## Before / Now
 
-- **THEN (Jan 20, 2026 (first 2026 border rejection)):** ~~TFDA border inspection feed (InfoId=52) logged the first 2026 Sudan III chili rejection, followed by 7 additional Sudan I, III, and IV rejections across spices and sauces through Sep 15, 2026; all 8 shipments were ordered destroyed.~~
-- **NOW (Dec 11, 2026 (as-of check)):** **TFDA DataAction official news feed (660 records through Dec 8, 2026) contains zero food-notice entries referencing Sudan dye border rejections after the Jan 20, 2026 finding.**
+- **THEN (Jan 20 to Sep 15, 2026):** TFDA's border-rejection open data (InfoId=52) lists 8 lots of spices, sauces and dried osmanthus in which Sudan I, III or IV was detected, from 8 importers: 4 lots from China, 2 from Vietnam, 1 from Hong Kong and 1 from India. All 8 were stopped at the border and ordered destroyed.
+- **NOW (Dec 22, 2026):** **All 8 notices were still listed in TFDA's open data, unchanged. TFDA has since listed one more Sudan-dye rejection, dated Dec 15, 2026, which is not included on this page.**
+
+## Revision
+
+- `2026-12-22`: Removed the statement that TFDA's news feed contained no matching notices. Only that one feed had been checked, so it could not show whether TFDA had said anything elsewhere. The TFDA records quoted here are unchanged. Added that a later notice, dated Dec 15, 2026, exists.
+- Earlier release: https://github.com/Spectating101/nocturnal-mirror/tree/ef77666
 
 ## Pen-Holders & Decision-Makers (Majority / Active Record)
 
@@ -19,7 +24,6 @@
   - `2026-09-01` (tfda_border_notice) [tfda-border-94e490e18d8c]: 馬拉盞 | 檢出蘇丹色素一號 | 進口商: 60325512 程盈有限公司 | 處置: 案內不符合商品依規定銷毀。
   - `2026-09-08` (tfda_border_notice) [tfda-border-b79c5eaf5918]: 調味醬(蟹肉風味) | 檢出蘇丹色素一號 | 進口商: 24623800 鼎勛國際有限公司 | 處置: 案內不符合商品依規定銷毀。
   - `2026-09-15` (tfda_border_notice) [tfda-border-11d87df7af23]: 調味粉 | 檢出蘇丹色素四號 | 進口商: 31176756 天崧企業有限公司 | 處置: 案內不符合商品依規定銷毀。
-  - `2026-12-11` (regulatory_silence_clock) [TFDA-CLOCK-2026-12-11-157766d2]: Day 325 since 2026-01-20: 0 official TFDA news notices matched keyword '蘇丹色素' in captured feed (sha256:157766d2ca21).
 
 ## Recorded Minority Dissents (Separate From Majority Ruling)
 
@@ -29,18 +33,18 @@ _None recorded._
 
 **Post 1 (hook):**
 
-8 Sudan I/III/IV food shipments were rejected and ordered destroyed at Taiwan's border between Jan 20 and Sep 15, 2026 across 4 origin jurisdictions.
+Eight imported lots were stopped at Taiwan's border between January and September 2026 after Sudan dyes were detected.
 
-Then (Jan 20, 2026 (first 2026 border rejection)): TFDA border inspection feed (InfoId=52) logged the first 2026 Sudan III chili rejection, followed by 7 additional Sudan I, III, and IV rejections across spices and sauces through Sep 15, 2026; all 8 shipments were ordered destroyed.
-Now (Dec 11, 2026 (as-of check)): TFDA DataAction official news feed (660 records through Dec 8, 2026) contains zero food-notice entries referencing Sudan dye border rejections after the Jan 20, 2026 finding.
+Then (Jan 20 to Sep 15, 2026): TFDA's border-rejection open data (InfoId=52) lists 8 lots of spices, sauces and dried osmanthus in which Sudan I, III or IV was detected, from 8 importers: 4 lots from China, 2 from Vietnam, 1 from Hong Kong and 1 from India. All 8 were stopped at the border and ordered destroyed.
+Now (Dec 22, 2026): All 8 notices were still listed in TFDA's open data, unchanged. TFDA has since listed one more Sudan-dye rejection, dated Dec 15, 2026, which is not included on this page.
 
 **Post 2 (named_pen_holders):**
 
-On the record (TFDA): TFDA (2026-12-11: Day 325 since 2026-01-20: 0 official TFDA news notices matched keyword '蘇丹色素' in captured feed (sha256:157766d2ca21).)
+On the record (TFDA): 8 border-rejection notices dated Jan 20 to Sep 15, 2026
 
 **Post 3 (loophole_and_pattern):**
 
-Border rejection rows appear in InfoId=52 open data without linked follow-up notices in the public TFDA DataAction news feed.
+TFDA lists each rejected lot as its own row. This page groups 8 of those rows by the type of dye detected.
 
 **Post 4 (vault_and_clock):**
 
@@ -50,16 +54,16 @@ Full receipt trail & pen-holder scorecards in the Vault for matter tfda-2026-sud
 
 ### Act 1: Cold Open
 
-Eight 2026 TFDA border rejections detected Sudan I, III, or IV in imported spices and sauces. Check the primary SHA-256 receipts.
+Eight TFDA border-rejection notices from 2026 record Sudan I, III or IV in imported food.
 
 ### Act 2: Receipt Drop (Before vs. Now)
 
-Compare Jan 20, 2026 (first 2026 border rejection) (TFDA border inspection feed (InfoId=52) logged the first 2026 Sudan III chili rejection, followed by 7 additional Sudan I, III, and IV rejections across spices and sauces through Sep 15, 2026; all 8 shipments were ordered destroyed.) against Dec 11, 2026 (as-of check) (TFDA DataAction official news feed (660 records through Dec 8, 2026) contains zero food-notice entries referencing Sudan dye border rejections after the Jan 20, 2026 finding.) using bound source passages.
+Compare Jan 20 to Sep 15, 2026 (TFDA's border-rejection open data (InfoId=52) lists 8 lots of spices, sauces and dried osmanthus in which Sudan I, III or IV was detected, from 8 importers: 4 lots from China, 2 from Vietnam, 1 from Hong Kong and 1 from India. All 8 were stopped at the border and ordered destroyed.) against Dec 22, 2026 (All 8 notices were still listed in TFDA's open data, unchanged. TFDA has since listed one more Sudan-dye rejection, dated Dec 15, 2026, which is not included on this page.) using bound source passages.
 
 ### Act 3: Pen-Holder Roll Call
 
-Examine named decision-makers and their signed actions: TFDA (2026-12-11: Day 325 since 2026-01-20: 0 official TFDA news notices matched keyword '蘇丹色素' in captured feed (sha256:157766d2ca21).).
+Examine named decision-makers and their signed actions: 8 border-rejection notices dated Jan 20 to Sep 15, 2026.
 
 ### Act 4: Open Clock & Blast Radius
 
-Border rejection rows appear in InfoId=52 open data without linked follow-up notices in the public TFDA DataAction news feed. Re-check scheduled for 2027-01-15.
+TFDA lists each rejected lot as its own row. This page groups 8 of those rows by the type of dye detected. Re-check scheduled for 2027-01-15.

@@ -2,18 +2,18 @@
   "schema": "nocturnal_publication_dossier.v1",
   "case_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
   "canonical_url": "/cases/tfda-2026-indonesia-cassava-sweetener-repeat.html",
-  "headline": "Taiwan TFDA 2026 Border Rejections: 14 Repeat Rejections for One Importer of Indonesia-Origin Snacks",
+  "headline": "Taiwan FDA Border Rejections: 14 Lots from Indonesia for One Importer Stopped at the Border (Jan–Sep 2026)",
   "editorial_status": "public_safe_cut",
   "conclusions_asserted": false,
   "at_a_glance": {
     "then": {
-      "label": "Jan 13, 2026 (first 5 rejections)",
-      "text": "TFDA border inspection feed (InfoId=52) logged 14 separate 2026 rejections (Jan 13 to Sep 22, 2026) for importer 22487569 covering Indonesia-origin cassava crackers, banana snacks, and peppercorns, including 13 sweetener detections (saccharin/cyclamate) and 1 fipronil detection.",
-      "struck_through": true
+      "label": "Jan 13 to Sep 22, 2026",
+      "text": "TFDA's border-rejection open data (InfoId=52) lists 14 rejected lots from Indonesia for one importer (company number 22487569): 13 lots of cassava, banana and other snack or baked products in which saccharin, cyclamate or both were detected, and one lot of peppercorns in which the pesticide fipronil was detected. All 14 were stopped at the border and ordered returned or destroyed.",
+      "struck_through": false
     },
     "now": {
-      "label": "Dec 11, 2026 (as-of check)",
-      "text": "Each of the 14 non-compliant shipments was ordered returned or destroyed at the border; TFDA DataAction news feed (through Dec 8, 2026) contains zero notices mentioning the importer or repeat rejection series.",
+      "label": "Dec 22, 2026",
+      "text": "All 14 notices were still listed in TFDA's open data, unchanged.",
       "struck_through": false
     }
   },
@@ -28,7 +28,7 @@
         "office": "Taiwan Food and Drug Administration",
         "portrait": {
           "url": null,
-          "source_url": "https://www.fda.gov.tw/DataAction",
+          "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
           "captured_at": null,
           "policy": "official_public_record_only"
         },
@@ -42,7 +42,7 @@
             "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
             "docket_or_ref": "tfda-border-442455b587d7",
             "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
+            "recorded_at": "2026-12-21T20:31:45Z"
           },
           {
             "action_id": "9f7f4392aaeb",
@@ -53,7 +53,7 @@
             "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
             "docket_or_ref": "tfda-border-7974b9addd73",
             "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
+            "recorded_at": "2026-12-21T20:31:45Z"
           },
           {
             "action_id": "b619b6f46388",
@@ -64,7 +64,7 @@
             "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
             "docket_or_ref": "tfda-border-e304db1a1d5a",
             "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
+            "recorded_at": "2026-12-21T20:31:45Z"
           },
           {
             "action_id": "caee66c5e17e",
@@ -75,7 +75,7 @@
             "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
             "docket_or_ref": "tfda-border-aaaa4a065a71",
             "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
+            "recorded_at": "2026-12-21T20:31:45Z"
           },
           {
             "action_id": "fd51579a643e",
@@ -86,7 +86,7 @@
             "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
             "docket_or_ref": "tfda-border-b891174a3271",
             "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
+            "recorded_at": "2026-12-21T20:31:45Z"
           },
           {
             "action_id": "5244513ca32c",
@@ -97,7 +97,7 @@
             "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
             "docket_or_ref": "tfda-border-3daa62368bb2",
             "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
+            "recorded_at": "2026-12-21T20:31:45Z"
           },
           {
             "action_id": "0e3dfda4b39d",
@@ -108,7 +108,7 @@
             "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
             "docket_or_ref": "tfda-border-cca9d7cc12ef",
             "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
+            "recorded_at": "2026-12-21T20:31:45Z"
           },
           {
             "action_id": "a5acb92f1db4",
@@ -119,7 +119,7 @@
             "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
             "docket_or_ref": "tfda-border-e50292acf125",
             "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
+            "recorded_at": "2026-12-21T20:31:45Z"
           },
           {
             "action_id": "b9796b8e5f14",
@@ -130,7 +130,7 @@
             "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
             "docket_or_ref": "tfda-border-d809b2b03cfc",
             "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
+            "recorded_at": "2026-12-21T20:31:45Z"
           },
           {
             "action_id": "26b76cca67d8",
@@ -141,7 +141,7 @@
             "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
             "docket_or_ref": "tfda-border-d644edfad7d2",
             "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
+            "recorded_at": "2026-12-21T20:31:45Z"
           },
           {
             "action_id": "23a8c098addf",
@@ -152,7 +152,7 @@
             "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
             "docket_or_ref": "tfda-border-ce60d634ec58",
             "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
+            "recorded_at": "2026-12-21T20:31:45Z"
           },
           {
             "action_id": "1b97bea36afd",
@@ -163,7 +163,7 @@
             "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
             "docket_or_ref": "tfda-border-4113a46c37c4",
             "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
+            "recorded_at": "2026-12-21T20:31:45Z"
           },
           {
             "action_id": "690883a6f152",
@@ -174,7 +174,7 @@
             "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
             "docket_or_ref": "tfda-border-67c7ee3faefc",
             "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
+            "recorded_at": "2026-12-21T20:31:45Z"
           },
           {
             "action_id": "74a3d8c6da92",
@@ -185,18 +185,7 @@
             "source_url": "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx",
             "docket_or_ref": "tfda-border-fa1843826ff2",
             "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
-          },
-          {
-            "action_id": "4fd19a17c938",
-            "matter_id": "tfda-2026-indonesia-cassava-sweetener-repeat",
-            "observed_at": "2026-12-11",
-            "action_summary": "Day 332 since 2026-01-13: 0 official TFDA news notices matched keyword '西霸企業' in captured feed (sha256:157766d2ca21).",
-            "outcome_tag": "regulatory_silence_clock",
-            "source_url": "https://www.fda.gov.tw/DataAction",
-            "docket_or_ref": "TFDA-CLOCK-2026-12-11-157766d2",
-            "is_minority_dissent": false,
-            "recorded_at": "2026-12-11T08:45:25Z"
+            "recorded_at": "2026-12-21T20:31:45Z"
           }
         ],
         "taint_alert_count": 0
@@ -205,24 +194,23 @@
     "recorded_minority_dissents": []
   },
   "distinct_source_urls": [
-    "https://www.fda.gov.tw/DataAction",
     "https://www.fda.gov.tw/UnsafeFood/UnsafeFood.aspx"
   ],
   "four_post_thread": [
     {
       "index": 1,
       "role": "hook",
-      "text": "One importer accounted for 14 separate Taiwan border rejections across 9 months in 2026 for Indonesia-origin snack shipments.\n\nThen (Jan 13, 2026 (first 5 rejections)): TFDA border inspection feed (InfoId=52) logged 14 separate 2026 rejections (Jan 13 to Sep 22, 2026) for importer 22487569 covering Indonesia-origin cassava crackers, banana snacks, and peppercorns, including 13 sweetener detections (saccharin/cyclamate) and 1 fipronil detection.\nNow (Dec 11, 2026 (as-of check)): Each of the 14 non-compliant shipments was ordered returned or destroyed at the border; TFDA DataAction news feed (through Dec 8, 2026) contains zero notices mentioning the importer or repeat rejection series."
+      "text": "Taiwan's border inspection stopped 14 lots from Indonesia for one importer between January and September 2026.\n\nThen (Jan 13 to Sep 22, 2026): TFDA's border-rejection open data (InfoId=52) lists 14 rejected lots from Indonesia for one importer (company number 22487569): 13 lots of cassava, banana and other snack or baked products in which saccharin, cyclamate or both were detected, and one lot of peppercorns in which the pesticide fipronil was detected. All 14 were stopped at the border and ordered returned or destroyed.\nNow (Dec 22, 2026): All 14 notices were still listed in TFDA's open data, unchanged."
     },
     {
       "index": 2,
       "role": "named_pen_holders",
-      "text": "On the record (TFDA): TFDA (2026-12-11: Day 332 since 2026-01-13: 0 official TFDA news notices matched keyword '西霸企業' in captured feed (sha256:157766d2ca21).)"
+      "text": "On the record (TFDA): 14 border-rejection notices dated Jan 13 to Sep 22, 2026"
     },
     {
       "index": 3,
       "role": "loophole_and_pattern",
-      "text": "Per-shipment return/destruction orders are logged individually in InfoId=52 without an aggregated repeat-importer summary in the DataAction news feed."
+      "text": "TFDA lists each rejected lot as its own row. This page groups 14 of those rows by importer."
     },
     {
       "index": 4,
@@ -234,22 +222,27 @@
     {
       "act": 1,
       "name": "Cold Open",
-      "body": "Fourteen 2026 TFDA border rejection rows trace to one importer of Indonesia-origin snacks. Review the verified open-data trail."
+      "body": "Fourteen TFDA border-rejection notices from 2026 list the same importer and the same country of origin."
     },
     {
       "act": 2,
       "name": "Receipt Drop (Before vs. Now)",
-      "body": "Compare Jan 13, 2026 (first 5 rejections) (TFDA border inspection feed (InfoId=52) logged 14 separate 2026 rejections (Jan 13 to Sep 22, 2026) for importer 22487569 covering Indonesia-origin cassava crackers, banana snacks, and peppercorns, including 13 sweetener detections (saccharin/cyclamate) and 1 fipronil detection.) against Dec 11, 2026 (as-of check) (Each of the 14 non-compliant shipments was ordered returned or destroyed at the border; TFDA DataAction news feed (through Dec 8, 2026) contains zero notices mentioning the importer or repeat rejection series.) using bound source passages."
+      "body": "Compare Jan 13 to Sep 22, 2026 (TFDA's border-rejection open data (InfoId=52) lists 14 rejected lots from Indonesia for one importer (company number 22487569): 13 lots of cassava, banana and other snack or baked products in which saccharin, cyclamate or both were detected, and one lot of peppercorns in which the pesticide fipronil was detected. All 14 were stopped at the border and ordered returned or destroyed.) against Dec 22, 2026 (All 14 notices were still listed in TFDA's open data, unchanged.) using bound source passages."
     },
     {
       "act": 3,
       "name": "Pen-Holder Roll Call",
-      "body": "Examine named decision-makers and their signed actions: TFDA (2026-12-11: Day 332 since 2026-01-13: 0 official TFDA news notices matched keyword '西霸企業' in captured feed (sha256:157766d2ca21).)."
+      "body": "Examine named decision-makers and their signed actions: 14 border-rejection notices dated Jan 13 to Sep 22, 2026."
     },
     {
       "act": 4,
       "name": "Open Clock & Blast Radius",
-      "body": "Per-shipment return/destruction orders are logged individually in InfoId=52 without an aggregated repeat-importer summary in the DataAction news feed. Re-check scheduled for 2027-01-15."
+      "body": "TFDA lists each rejected lot as its own row. This page groups 14 of those rows by importer. Re-check scheduled for 2027-01-15."
     }
-  ]
+  ],
+  "revision": {
+    "date": "2026-12-22",
+    "text": "Removed the statement that TFDA's news feed contained no matching notices. Only that one feed had been checked, so it could not show whether TFDA had said anything elsewhere. The TFDA records quoted here are unchanged. The summary now also covers the lots that were neither cassava nor banana products.",
+    "earlier_release_url": "https://github.com/Spectating101/nocturnal-mirror/tree/ef77666"
+  }
 }
