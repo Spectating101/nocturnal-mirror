@@ -2,7 +2,7 @@
 
 **https://spectating101.github.io/nocturnal-mirror/**
 
-5,685 notices of goods that failed Taiwan's border inspection, from Taiwan's Food and Drug Administration (TFDA), in English and Chinese. 2,970 of them are no longer on TFDA's own list. Coverage: 2007-08-08 to 2014-11-29 and 2022-01-04 to 2026-12-22. Updated every week.
+5,685 notices of goods that failed Taiwan's border inspection, from Taiwan's Food and Drug Administration (TFDA), in English and Chinese. 2,970 of them are no longer on TFDA's own list. Coverage: 2007-08-08 to 2014-11-29 and 2022-01-04 to 2026-12-23. Updated every week.
 
 - `data/records.csv`: one row per notice, with product, country, problem, substance and amount, outcome, and whether TFDA still lists it
 - `data/history.json`: the same, with the source copies, their hashes and TFDA's archived list totals
